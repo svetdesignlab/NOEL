@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="НOËL — премиальные новогодние ёлки, украшения и праздничный декор. Создайте атмосферу настоящего волшебства.">
+  <title>НOËL — Магия праздника в деталях</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+  <div class="announcement">
+    <p>Волшебство начинается с деталей</p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+
+      <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navigation navigation-left" id="navigation">
+        <a href="#collections">Коллекции</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+      </nav>
+
+      <a href="#" class="logo" aria-label="НOËL — главная">
+        НOËL
+        <span>МАГИЯ ПРАЗДНИКА</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="header-icon search-button" id="searchButton" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+
+        <button class="header-icon" id="favoritesButton" aria-label="Избранное">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.7Z"></path>
+          </svg>
+          <span class="action-count" id="favoriteCount">0</span>
+        </button>
+
+        <button class="header-icon" id="cartButton" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 3h2l2.2 12.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6"></path>
+            <circle cx="10" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+          </svg>
+          <span class="action-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content reveal">
+        <span class="eyebrow">КОЛЛЕКЦИЯ НОВОГО СЕЗОНА</span>
+
+        <h1>
+          Время создавать<br>
+          <em>волшебство</em>
+        </h1>
+
+        <p>
+          Искусство праздничного оформления.<br>
+          Ёлки, украшения и детали, которые создают атмосферу.
+        </p>
+
+        <a href="#collections" class="gold-button">
+          Открыть коллекцию
+          <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>ПРАЗДНИК В КАЖДОЙ ДЕТАЛИ</span>
+        <span>01 — 03</span>
+      </div>
+
+      <div class="hero-decoration">N</div>
+    </section>
+
+    <section class="intro section-padding" id="about">
+      <div class="intro-top">
+        <span class="section-label">ФИЛОСОФИЯ НOËL</span>
+        <span class="intro-line"></span>
+      </div>
+
+      <div class="intro-content reveal">
+        <h2>
+          Настоящее волшебство<br>
+          <em>рождается из деталей</em>
+        </h2>
+
+        <p>
+          Мы верим, что праздничная атмосфера — это больше,
+          чем украшения. Это настроение, эстетика и особенные
+          моменты, которые хочется сохранить.
+        </p>
+      </div>
+    </section>
+
+    <section class="collections section-padding" id="collections">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-label">МИР ПРАЗДНИКА</span>
+          <h2>Наши <em>коллекции</em></h2>
+        </div>
+        <a href="#catalog" class="text-link">Весь каталог <span>→</span></a>
+      </div>
+
+      <div class="collection-grid">
+
+        <a href="#catalog" class="collection-card collection-large reveal" data-category="trees">
+          <img
+            src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=85"
+            alt="Роскошная новогодняя ёлка"
+          >
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <span>01 / КОЛЛЕКЦИЯ</span>
+            <h3>Ёлки</h3>
+            <p>Центр праздничной композиции</p>
+          </div>
+          <span class="collection-arrow">↗</span>
+        </a>
+
+        <a href="#catalog" class="collection-card reveal" data-category="toys">
+          <img
+            src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=900&q=85"
+            alt="Новогодние украшения"
+          >
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <span>02 / КОЛЛЕКЦИЯ</span>
+            <h3>Украшения</h3>
+            <p>Блеск в каждой детали</p>
+          </div>
+          <span class="collection-arrow">↗</span>
+        </a>
+
+        <a href="#catalog" class="collection-card reveal" data-category="garlands">
+          <img
+            src="https://images.unsplash.com/photo-1513297887119-d46091b24bfa?auto=format&fit=crop&w=900&q=85"
+            alt="Праздничные гирлянды"
+          >
+          <div class="collection-overlay"></div>
+          <div class="collection-info">
+            <span>03 / КОЛЛЕКЦИЯ</span>
+            <h3>Свет и декор</h3>
+            <p>Атмосфера тёплого праздника</p>
+          </div>
+          <span class="collection-arrow">↗</span>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="featured-banner">
+      <div class="featured-image"></div>
+      <div class="featured-overlay"></div>
+
+      <div class="featured-content reveal">
+        <span class="section-label">ИСКУССТВО СОЗДАВАТЬ АТМОСФЕРУ</span>
+        <h2>Праздник,<br>который <em>остаётся</em></h2>
+        <p>Выбирайте детали, которые превращают обычный интерьер в особенное пространство.</p>
+        <a href="#catalog" class="gold-button">
+          Смотреть украшения <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="catalog section-padding" id="catalog">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-label">ВЫБРАННОЕ ДЛЯ ВАС</span>
+          <h2>Праздничная <em>коллекция</em></h2>
+        </div>
+        <p class="catalog-description">Предметы, из которых складывается эстетика вашего праздника.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="catalog-filters" id="catalogFilters">
+          <button class="filter-button active" data-filter="all">Всё</button>
+          <button class="filter-button" data-filter="trees">Ёлки</button>
+          <button class="filter-button" data-filter="toys">Украшения</button>
+          <button class="filter-button" data-filter="garlands">Гирлянды</button>
+          <button class="filter-button" data-filter="decor">Декор</button>
+        </div>
+
+        <label class="sort-label">
+          Сортировка
+          <select id="sortSelect" aria-label="Сортировка товаров">
+            <option value="default">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="name">По названию</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Карточки товаров создаются через JavaScript -->
+      </div>
+
+      <div class="catalog-empty" id="catalogEmpty" hidden>
+        <p>В этой коллекции пока нет товаров.</p>
+      </div>
+    </section>
+
+    <section class="gift-section section-padding">
+      <div class="gift-image">
+        <img
+          src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=85"
+          alt="Праздничная подарочная упаковка"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="gift-content reveal">
+        <span class="section-label">ОСОБЕННОЕ ВНИМАНИЕ</span>
+        <h2>Подарки с<br><em>характером</em></h2>
+        <p>
+          Эстетика начинается с первого взгляда.
+          Подберите особенный подарок, который расскажет
+          о вашем внимании лучше слов.
+        </p>
+        <a href="#catalog" class="gold-button">
+          Выбрать подарок <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="advantages section-padding">
+      <div class="section-heading centered reveal">
+        <span class="section-label">ПОЧЕМУ НOËL</span>
+        <h2>Красота в каждой <em>детали</em></h2>
+      </div>
+
+      <div class="advantages-grid">
+        <div class="advantage-card reveal">
+          <span class="advantage-number">01</span>
+          <div class="advantage-icon">✧</div>
+          <h3>Продуманная эстетика</h3>
+          <p>Внимание к форме, цвету и каждой детали праздничного оформления.</p>
+        </div>
+
+        <div class="advantage-card reveal">
+          <span class="advantage-number">02</span>
+          <div class="advantage-icon">◇</div>
+          <h3>Особенные коллекции</h3>
+          <p>Подборки украшений для создания гармоничного праздничного интерьера.</p>
+        </div>
+
+        <div class="advantage-card reveal">
+          <span class="advantage-number">03</span>
+          <div class="advantage-icon">❋</div>
+          <h3>Забота о деталях</h3>
+          <p>Праздничное настроение начинается с выбора и продолжается в мелочах.</p>
+        </div>
+
+        <div class="advantage-card reveal">
+          <span class="advantage-number">04</span>
+          <div class="advantage-icon">✳</div>
+          <h3>Вдохновение каждый день</h3>
+          <p>Идеи и сочетания для создания неповторимой атмосферы дома.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="newsletter-decoration">N</div>
+      <div class="newsletter-content reveal">
+        <span class="section-label">ПИСЬМА С ПРАЗДНИЧНЫМ НАСТРОЕНИЕМ</span>
+        <h2>Вдохновение<br><em>начинается здесь</em></h2>
+        <p>Подписывайтесь, чтобы первыми узнавать о новых коллекциях и праздничных идеях.</p>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Ваш электронный адрес"
+            required
+          >
+          <button type="submit" aria-label="Подписаться">→</button>
+        </form>
+
+        <span class="newsletter-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</span>
+        <p class="newsletter-message" id="newsletterMessage" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">
+          НOËL
+          <span>МАГИЯ ПРАЗДНИКА</span>
+        </a>
+        <p>Создаём настроение.<br>Сохраняем волшебство.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Покупателям</h4>
+        <a href="#catalog">Каталог</a>
+        <a href="#collections">Коллекции</a>
+        <a href="#about">О бренде</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Информация</h4>
+        <a href="#footer">Доставка и оплата</a>
+        <a href="#footer">Возврат товаров</a>
+        <a href="#footer">Политика конфиденциальности</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Связаться с нами</h4>
+        <a href="mailto:hello@noel-shop.ru">hello@noel-shop.ru</a>
+        <p>Ежедневно, 10:00–20:00</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom" id="footer">
+      <span>© 2026 НOËL. Все права защищены.</span>
+      <span>СОЗДАНО С ЛЮБОВЬЮ К ПРАЗДНИКУ</span>
+    </div>
+  </footer>
+
+  <!-- Затемнение для боковых панелей -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Панель корзины -->
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-header">
+      <h3>Ваша корзина</h3>
+      <button class="drawer-close" aria-label="Закрыть">×</button>
+    </div>
+    <div class="drawer-content" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="drawer-total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <button class="gold-button drawer-checkout" id="checkoutButton">
+        Оформить заказ <span>→</span>
+      </button>
+      <p>Демонстрационный режим магазина. Оплата пока не подключена.</p>
+    </div>
+  </aside>
+
+  <!-- Панель избранного -->
+  <aside class="drawer" id="favoritesDrawer" aria-label="Избранное">
+    <div class="drawer-header">
+      <h3>Избранное</h3>
+      <button class="drawer-close" aria-label="Закрыть">×</button>
+    </div>
+    <div class="drawer-content" id="favoriteItems"></div>
+  </aside>
+
+  <!-- Панель поиска -->
+  <aside class="drawer search-drawer" id="searchDrawer" aria-label="Поиск товаров">
+    <div class="drawer-header">
+      <h3>Поиск</h3>
+      <button class="drawer-close" aria-label="Закрыть">×</button>
+    </div>
+    <div class="search-content">
+      <input type="search" id="searchInput" placeholder="Что вы ищете?">
+      <p>Введите название товара или категории.</p>
+    </div>
+  </aside>
+
+  <!-- Уведомления -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
