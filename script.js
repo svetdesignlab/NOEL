@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
       categoryName: "Гирлянды",
       description: "Декоративная гирлянда с огоньками",
       price: 2700,
-      image: "https://images.unsplash.com/photo-1482380623189-7c9a2b4f5eab?auto=format&fit=crop&w=700&q=85",
+      image: "https://images.unsplash.com/photo-1513297887119-d46091b24bfa?auto=format&fit=crop&w=700&q=85",
       badge: ""
     }
   ];
